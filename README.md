@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-NovelAI is a monthly subscription service for AI-assisted image generation, storytelling, or simply a LLM powered sandbox for your imagination.
+NovelAI provides an AI-powered platform offering image generation, text storytelling, and a sandbox for creative AI interactions. Subscribers gain access to advanced diffusion models that create anime-style artwork, as well as large language models for generating narratives, dialogues, and worldbuilding content. The service emphasizes user-friendly prompt engineering, unlimited generations within subscription limits, and community-shared resources. It positions itself as a premier tool for creators, writers, and artists seeking AI assistance without requiring deep technical setup.
 
-**Areas:** Artificial Intelligence · Image Generation · LLM · Storytelling
+**Areas:** Artificial Intelligence · Image Generation · LLM · Storytelling · AI Image Generation · Story Generation · Anime Art · Creative Tools · Subscription Service - Artificial Intelligence - Image Generation - LLM - Storytelling
 
 ## NovelAI on APIs.io
 
@@ -89,7 +89,34 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Novelai Agentic Access](https://apis.io/agentic-access/novelai/novelai-agentic-access/)
+- [NovelAI Agentic Access](https://apis.io/agentic-access/novelai/novelai-agentic-access/)
+
+#### JSON Schema (16)
+
+The data models the API reads and writes.
+
+- [AccountInformationResponse](https://apis.io/schemas/novelai/novelai-account-information-response/)
+- [AiGenerateImageRequest](https://apis.io/schemas/novelai/novelai-ai-generate-image-request/)
+- [AiGenerateImageResponse](https://apis.io/schemas/novelai/novelai-ai-generate-image-response/)
+- [AiGeneratePromptRequest](https://apis.io/schemas/novelai/novelai-ai-generate-prompt-request/)
+- [AiGenerateRequest](https://apis.io/schemas/novelai/novelai-ai-generate-request/)
+- [AiGenerateStreamableResponse](https://apis.io/schemas/novelai/novelai-ai-generate-streamable-response/)
+- [AiModuleDto](https://apis.io/schemas/novelai/novelai-ai-module-dto/)
+- [AiSequenceClassificationResponse](https://apis.io/schemas/novelai/novelai-ai-sequence-classification-response/)
+- [BindSubscriptionRequest](https://apis.io/schemas/novelai/novelai-bind-subscription-request/)
+- [BuyTrainingStepsRequest](https://apis.io/schemas/novelai/novelai-buy-training-steps-request/)
+- [ChangeSubscriptionPlanRequest](https://apis.io/schemas/novelai/novelai-change-subscription-plan-request/)
+- [CreateUserRequest](https://apis.io/schemas/novelai/novelai-create-user-request/)
+- [SubscriptionResponse](https://apis.io/schemas/novelai/novelai-subscription-response/)
+- [UpsertConsentRequest](https://apis.io/schemas/novelai/novelai-upsert-consent-request/)
+- [UserData](https://apis.io/schemas/novelai/novelai-user-data/)
+- [UserSubmissionInput](https://apis.io/schemas/novelai/novelai-user-submission-input/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Novelai Context](https://apis.io/jsonld/novelai/novelai-context/)
 
 #### Collections (6)
 
@@ -102,54 +129,64 @@ Postman and Open Collection request collections.
 - [NovelAI Primary /ai/ /ai/ /user/ API](https://apis.io/collections/novelai/open-novelai-user-api/)
 - [NovelAI Primary /ai/ /ai/ /user/subscription/ API](https://apis.io/collections/novelai/open-novelai-user-subscription-api/)
 
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [NovelAI API Rules](https://apis.io/rules/novelai/novelai-rules/)
+
 #### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Novelai Authentication](https://apis.io/security/novelai/novelai-authentication/)
-- [Novelai Domain Security](https://apis.io/security/novelai/novelai-domain-security/)
-- [Novelai Vulnerability Disclosure](https://apis.io/security/novelai/novelai-vulnerability-disclosure/)
+- [NovelAI Authentication](https://apis.io/security/novelai/novelai-authentication/)
+- [NovelAI Domain Security](https://apis.io/security/novelai/novelai-domain-security/)
+- [NovelAI Vulnerability Disclosure](https://apis.io/security/novelai/novelai-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Novelai Plans Pricing](https://apis.io/plans/novelai/novelai-plans-pricing/)
+- [NovelAI Plans Pricing](https://apis.io/plans/novelai/novelai-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Novelai Rate Limits](https://apis.io/rate-limits/novelai/novelai-rate-limits/)
+- [NovelAI Rate Limits](https://apis.io/rate-limits/novelai/novelai-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Novelai Finops](https://apis.io/finops/novelai/novelai-finops/)
+- [NovelAI Finops](https://apis.io/finops/novelai/novelai-finops/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://novelai.net/)
+- [Documentation](https://docs.novelai.net/)
 - [Blog](https://novelai.net/stories)
+- [Terms of service](https://novelai.net/terms)
+- [Privacy policy](https://novelai.net/privacy)
 - [GitHub](https://github.com/NovelAI)
+- [Status](https://status.novelai.net/)
 
 ## API Evangelist rating
 
-**Kin Score 25.3** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 29.7** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 39.3 |
-| Contract quality | 45.2 |
-| Contract governance | 0.0 |
-| Operational transparency | 10.5 |
+| Contract quality | 51.5 |
+| Contract governance | 13.6 |
+| Operational transparency | 21.4 |
 | Developer ergonomics | 23.8 |
-| Access clarity | 7.9 |
+| Access clarity | 6.4 |
 
-**Agent readiness 23.7** — agent-aware
+**Agent readiness 27.9** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -160,7 +197,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
 | Error Semantics | verified |
-| OpenAPI Examples | — |
+| OpenAPI Examples | partial |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
@@ -172,6 +209,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 16.4** — AI & Biometrics
 
